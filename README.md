@@ -1,6 +1,6 @@
 # Young's Garden
 
-Young's Garden is an iPhone app for keeping track of the plants in my garden.
+Young's Garden is an app to identify, track, and monitor the condition of my plants.
 It turns the repeated habit of asking ChatGPT about plant photos into a focused app flow: take or import a photo, identify the plant, and see the practical care details I usually want to know at a glance.
 
 ## Screenshots
@@ -38,4 +38,4 @@ It turns the repeated habit of asking ChatGPT about plant photos into a focused 
 
 ## Note
 
-This is a personal app and is not published on the App Store. While there are already many garden apps available, I built this one for my own gardening needs and am currently exploring whether it could also be useful to others.
+This is a personal app and is not published on the App Store. While there are already many gardening apps available, I built this one for my own gardening needs and am currently exploring whether it could also be useful to others.
