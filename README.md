@@ -36,6 +36,6 @@ It turns the repeated habit of asking ChatGPT about plant photos into a focused 
 3. Review the result, then save it as a new plant or add the photo to an existing plant.
 4. Open the plant detail screen to view care information, condition checks, and photo history.
 
-## Repository Note
+## Note
 
-This is a personal app and is not published on the App Store.
+This is a personal app and is not published on the App Store. While there are already many garden apps available, I built this one for my own gardening needs and am currently exploring whether it could also be useful to others.
